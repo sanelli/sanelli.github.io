@@ -1,6 +1,18 @@
 years:
   - label: 2026
     entries:
+      - title: Glory Days
+        url: "https://en.wikipedia.org/wiki/Glory_Days_(Little_Mix_album)"
+        date: 2026-11-30
+        rating: 4
+        artists:
+          - name: Little Mix
+            url: "https://en.wikipedia.org/wiki/Little_Mix"
+        year: 2016
+        genres:
+          - dance-pop
+          - pop
+          - "R&B"
       - title: Shawn Mendes
         url: "https://en.wikipedia.org/wiki/Shawn_Mendes_(album)"
         date: 2026-11-23
