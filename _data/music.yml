@@ -1,6 +1,17 @@
 years:
   - label: 2026
     entries:
+      - title: Ci vorrebbe il mare
+        url: "https://it.wikipedia.org/wiki/Ci_vorrebbe_il_mare_(album)"
+        cover: /assets/images/covers/ci-vorrebbe-il-mare.jpg
+        date: 2026-12-01
+        rating: 4
+        artists:
+          - name: Marco Masini
+            url: "https://en.wikipedia.org/wiki/Marco_Masini"
+        year: 2006
+        genres:
+          - pop
       - title: La traviata
         url: "https://en.wikipedia.org/wiki/La_traviata"
         cover: /assets/images/covers/la-traviata-callas-santini.jpg
