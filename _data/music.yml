@@ -1,6 +1,21 @@
 years:
   - label: 2026
     entries:
+      - title: La traviata
+        url: "https://en.wikipedia.org/wiki/La_traviata"
+        cover: /assets/images/covers/la-traviata-callas-santini.jpg
+        date: 2026-12-01
+        rating: 4
+        artists:
+          - name: Giuseppe Verdi
+            url: "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+          - name: Maria Callas
+            url: "https://en.wikipedia.org/wiki/Maria_Callas"
+          - name: Gabriele Santini
+            url: "https://en.wikipedia.org/wiki/Gabriele_Santini"
+        year: 1953
+        genres:
+          - opera
       - title: "Good Luck, Babe!"
         url: "https://en.wikipedia.org/wiki/Good_Luck,_Babe!"
         subtitles:
