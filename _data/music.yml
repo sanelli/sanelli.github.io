@@ -1,6 +1,17 @@
 years:
   - label: 2026
     entries:
+      - title: Almost Famous
+        url: "https://en.wikipedia.org/wiki/Almost_Famous_(Lumidee_album)"
+        cover: /assets/images/covers/almost-famous-lumidee.jpg
+        date: 2026-12-02
+        rating: 4
+        artists:
+          - name: Lumidee
+            url: "https://en.wikipedia.org/wiki/Lumidee"
+        year: 2003
+        genres:
+          - "R&B"
       - title: Ci vorrebbe il mare
         url: "https://it.wikipedia.org/wiki/Ci_vorrebbe_il_mare_(album)"
         cover: /assets/images/covers/ci-vorrebbe-il-mare.jpg
