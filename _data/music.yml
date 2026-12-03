@@ -1,6 +1,19 @@
 years:
   - label: 2026
     entries:
+      - title: PCD
+        url: "https://en.wikipedia.org/wiki/PCD_(album)"
+        cover: /assets/images/covers/pcd.jpg
+        date: 2026-12-03
+        rating: 4
+        artists:
+          - name: The Pussycat Dolls
+            url: "https://en.wikipedia.org/wiki/The_Pussycat_Dolls"
+        year: 2005
+        genres:
+          - pop
+          - dance-pop
+          - "R&B"
       - title: Almost Famous
         url: "https://en.wikipedia.org/wiki/Almost_Famous_(Lumidee_album)"
         cover: /assets/images/covers/almost-famous-lumidee.jpg
