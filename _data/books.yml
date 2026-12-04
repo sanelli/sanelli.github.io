@@ -1438,6 +1438,15 @@ backlog:
     genres:
       - gay
       - novel
+  - title: Deviants
+    cover: /assets/images/covers/deviants.jpg
+    authors:
+      - name: Santanu Bhattacharya
+    language: English
+    year: 2025
+    genres:
+      - gay
+      - novel
   - title: Dubliners
     url: "https://en.wikipedia.org/wiki/Dubliners"
     authors:
@@ -1457,6 +1466,17 @@ backlog:
     genres:
       - dystopian
       - science fiction
+  - title: Fruit Fly
+    cover: /assets/images/covers/fruit-fly.jpg
+    authors:
+      - name: Josh Silver
+        url: "https://en.wikipedia.org/wiki/Josh_Silver_(author)"
+    language: English
+    year: 2026
+    genres:
+      - gay
+      - satire
+      - thriller
   - title: Gli occhi del drago
     url: "https://en.wikipedia.org/wiki/The_Eyes_of_the_Dragon"
     subtitles:
