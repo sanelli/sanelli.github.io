@@ -1,6 +1,19 @@
 years:
   - label: 2026
     entries:
+      - title: "Good Girl Gone Bad: Reloaded"
+        url: "https://en.wikipedia.org/wiki/Good_Girl_Gone_Bad:_Reloaded"
+        cover: /assets/images/covers/good-girl-gone-bad-reloaded.jpg
+        date: 2026-12-04
+        rating: 4
+        artists:
+          - name: Rihanna
+            url: "https://en.wikipedia.org/wiki/Rihanna"
+        year: 2008
+        genres:
+          - pop
+          - dance-pop
+          - "R&B"
       - title: PCD
         url: "https://en.wikipedia.org/wiki/PCD_(album)"
         cover: /assets/images/covers/pcd.jpg
