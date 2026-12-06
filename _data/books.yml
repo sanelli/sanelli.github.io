@@ -28,6 +28,23 @@ years:
   - label: 2026
     entries:
       - title: Magic Knight Rayearth
+        cover: /assets/images/covers/magic-knight-rayearth-part2-book3.jpg
+        url: "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
+        subtitles:
+          - "PART TWO: BOOK THREE"
+        date: 2026-12-06
+        series_final: true
+        authors:
+          - name: CLAMP
+            url: "https://en.wikipedia.org/wiki/Clamp_(manga_artists)"
+        language: English
+        year: 1995
+        genres:
+          - isekai
+          - manga
+          - mecha
+          - sword and sorcery
+      - title: Magic Knight Rayearth
         cover: /assets/images/covers/magic-knight-rayearth-part2-book2.jpg
         url: "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
         subtitles:
