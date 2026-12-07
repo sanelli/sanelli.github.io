@@ -1,6 +1,21 @@
 years:
   - label: 2026
     entries:
+      - title: My Only Wish (This Year)
+        url: "https://en.wikipedia.org/wiki/My_Only_Wish_(This_Year)"
+        cover: /assets/images/covers/my-only-wish-this-year-ep.jpg
+        subtitles:
+          - EP
+        date: 2026-12-07
+        rating: 5
+        artists:
+          - name: Britney Spears
+            url: "https://en.wikipedia.org/wiki/Britney_Spears"
+          - name: Way 2 Nice
+        year: 2026
+        genres:
+          - christmas
+          - teen pop
       - title: "Miss E... So Addictive"
         url: "https://en.wikipedia.org/wiki/Miss_E..._So_Addictive"
         cover: /assets/images/covers/miss-e-so-addictive.jpg
