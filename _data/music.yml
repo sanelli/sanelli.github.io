@@ -1,6 +1,19 @@
 years:
   - label: 2026
     entries:
+      - title: "Miss E... So Addictive"
+        url: "https://en.wikipedia.org/wiki/Miss_E..._So_Addictive"
+        cover: /assets/images/covers/miss-e-so-addictive.jpg
+        date: 2026-12-07
+        rating: 4
+        artists:
+          - name: Missy Elliott
+            url: "https://en.wikipedia.org/wiki/Missy_Elliott"
+        year: 2001
+        genres:
+          - hip-hop
+          - dance
+          - "R&B"
       - title: "Good Girl Gone Bad: Reloaded"
         url: "https://en.wikipedia.org/wiki/Good_Girl_Gone_Bad:_Reloaded"
         cover: /assets/images/covers/good-girl-gone-bad-reloaded.jpg
