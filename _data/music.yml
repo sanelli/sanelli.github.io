@@ -1,6 +1,22 @@
 years:
   - label: 2026
     entries:
+      - title: Fairytale of New York
+        url: "https://en.wikipedia.org/wiki/Fairytale_of_New_York"
+        cover: /assets/images/covers/fairytale-of-new-york-hozier-buckley.jpg
+        subtitles:
+          - Single
+        date: 2026-12-07
+        rating: 4
+        artists:
+          - name: Hozier
+            url: "https://en.wikipedia.org/wiki/Hozier"
+          - name: Jessie Buckley
+            url: "https://en.wikipedia.org/wiki/Jessie_Buckley"
+        year: 2026
+        genres:
+          - celtic rock
+          - christmas
       - title: My Only Wish (This Year)
         url: "https://en.wikipedia.org/wiki/My_Only_Wish_(This_Year)"
         cover: /assets/images/covers/my-only-wish-this-year-ep.jpg
