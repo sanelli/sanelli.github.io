@@ -1,6 +1,18 @@
 years:
   - label: 2026
     entries:
+      - title: Some Nights
+        url: "https://en.wikipedia.org/wiki/Some_Nights_(album)"
+        cover: /assets/images/covers/some-nights.jpg
+        date: 2026-12-08
+        rating: 4
+        artists:
+          - name: Fun.
+            url: "https://en.wikipedia.org/wiki/Fun_(band)"
+        year: 2012
+        genres:
+          - pop rock
+          - indie pop
       - title: Skyfall
         url: "https://en.wikipedia.org/wiki/Skyfall_(song)"
         cover: /assets/images/covers/skyfall.jpg
