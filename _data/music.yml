@@ -1,6 +1,20 @@
 years:
   - label: 2026
     entries:
+      - title: Skyfall
+        url: "https://en.wikipedia.org/wiki/Skyfall_(song)"
+        cover: /assets/images/covers/skyfall.jpg
+        subtitles:
+          - Single
+        date: 2026-12-08
+        rating: 4
+        artists:
+          - name: Adele
+            url: "https://en.wikipedia.org/wiki/Adele"
+        year: 2012
+        genres:
+          - orchestral pop
+          - pop soul
       - title: Fairytale of New York
         url: "https://en.wikipedia.org/wiki/Fairytale_of_New_York"
         cover: /assets/images/covers/fairytale-of-new-york-hozier-buckley.jpg
