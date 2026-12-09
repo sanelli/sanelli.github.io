@@ -1,6 +1,24 @@
 years:
   - label: 2026
     entries:
+      - title: Debí Tirar Más Fotos
+        url: "https://en.wikipedia.org/wiki/Deb%C3%AD_Tirar_M%C3%A1s_Fotos"
+        cover: /assets/images/covers/debi-tirar-mas-fotos.jpg
+        date: 2026-12-09
+        rating: 4
+        artists:
+          - name: Bad Bunny
+            url: "https://en.wikipedia.org/wiki/Bad_Bunny"
+        year: 2025
+        genres:
+          - alternative reggaeton
+          - plena
+          - jíbaro
+          - salsa
+          - bomba
+          - reggaeton
+          - house
+          - dembow
       - title: Lover
         url: "https://en.wikipedia.org/wiki/Lover_(album)"
         cover: /assets/images/covers/lover.jpg
