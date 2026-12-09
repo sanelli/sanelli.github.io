@@ -1,6 +1,23 @@
 years:
   - label: 2026
     entries:
+      - title: Si può dare di più
+        url: "https://en.wikipedia.org/wiki/Si_pu%C3%B2_dare_di_pi%C3%B9"
+        cover: /assets/images/covers/si-puo-dare-di-piu.jpg
+        subtitles:
+          - Single
+        date: 2026-12-09
+        rating: 4
+        artists:
+          - name: Gianni Morandi
+            url: "https://en.wikipedia.org/wiki/Gianni_Morandi"
+          - name: Umberto Tozzi
+            url: "https://en.wikipedia.org/wiki/Umberto_Tozzi"
+          - name: Enrico Ruggeri
+            url: "https://en.wikipedia.org/wiki/Enrico_Ruggeri"
+        year: 1987
+        genres:
+          - pop
       - title: Eco di sirene
         url: "https://it.wikipedia.org/wiki/Eco_di_sirene_(album)"
         cover: /assets/images/covers/eco-di-sirene.jpg
