@@ -1,6 +1,19 @@
 years:
   - label: 2026
     entries:
+      - title: Lover
+        url: "https://en.wikipedia.org/wiki/Lover_(album)"
+        cover: /assets/images/covers/lover.jpg
+        date: 2026-12-09
+        rating: 4
+        artists:
+          - name: Taylor Swift
+            url: "https://en.wikipedia.org/wiki/Taylor_Swift"
+        year: 2019
+        genres:
+          - synth-pop
+          - dream pop
+          - pop rock
       - title: Some Nights
         url: "https://en.wikipedia.org/wiki/Some_Nights_(album)"
         cover: /assets/images/covers/some-nights.jpg
