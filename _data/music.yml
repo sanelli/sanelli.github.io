@@ -1,6 +1,20 @@
 years:
   - label: 2026
     entries:
+      - title: Eco di sirene
+        url: "https://it.wikipedia.org/wiki/Eco_di_sirene_(album)"
+        cover: /assets/images/covers/eco-di-sirene.jpg
+        date: 2026-12-09
+        rating: 5
+        artists:
+          - name: Carmen Consoli
+            url: "https://en.wikipedia.org/wiki/Carmen_Consoli"
+        year: 2018
+        genres:
+          - pop rock
+          - acoustic
+          - folk
+          - musica d'autore
       - title: Debí Tirar Más Fotos
         url: "https://en.wikipedia.org/wiki/Deb%C3%AD_Tirar_M%C3%A1s_Fotos"
         cover: /assets/images/covers/debi-tirar-mas-fotos.jpg
