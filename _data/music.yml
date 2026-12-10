@@ -1,6 +1,21 @@
 years:
   - label: 2026
     entries:
+      - title: Un'estate al mare / Bing Bang Being
+        url: "https://it.wikipedia.org/wiki/Un%27estate_al_mare/Bing_Bang_Being"
+        cover: /assets/images/covers/unestate-al-mare-bing-bang-being.jpg
+        subtitles:
+          - Single
+          - Digital 45
+        date: 2026-12-10
+        rating: 4
+        artists:
+          - name: Giuni Russo
+            url: "https://en.wikipedia.org/wiki/Giuni_Russo"
+        year: 1982
+        genres:
+          - pop
+          - new wave
       - title: Giuni
         url: "https://it.wikipedia.org/wiki/Giuni"
         cover: /assets/images/covers/giuni.jpg
