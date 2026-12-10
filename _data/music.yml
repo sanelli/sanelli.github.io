@@ -1,6 +1,19 @@
 years:
   - label: 2026
     entries:
+      - title: Giuni
+        url: "https://it.wikipedia.org/wiki/Giuni"
+        cover: /assets/images/covers/giuni.jpg
+        date: 2026-12-10
+        rating: 4
+        artists:
+          - name: Giuni Russo
+            url: "https://en.wikipedia.org/wiki/Giuni_Russo"
+        year: 1986
+        genres:
+          - pop
+          - art pop
+          - pop rock
       - title: Si può dare di più
         url: "https://en.wikipedia.org/wiki/Si_pu%C3%B2_dare_di_pi%C3%B9"
         cover: /assets/images/covers/si-puo-dare-di-piu.jpg
