@@ -1020,6 +1020,23 @@ backlog:
     genres:
       - action role-playing
       - roguelike
+  - title: "Hollow Knight: Silksong – Sea of Sorrow"
+    url: "https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong_%E2%80%93_Sea_of_Sorrow"
+    subtitles:
+      - DLC
+    developers:
+      - name: Team Cherry
+        url: "https://en.wikipedia.org/wiki/Team_Cherry"
+    publishers:
+      - name: Team Cherry
+        url: "https://en.wikipedia.org/wiki/Team_Cherry"
+    console:
+      name: Nintendo Switch 2
+      url: "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+    year: 2026
+    genres:
+      - metroidvania
+      - soulslike
   - title: Little Nightmares II
     url: "https://en.wikipedia.org/wiki/Little_Nightmares_II"
     developers:
