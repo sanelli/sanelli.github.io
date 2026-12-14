@@ -4,6 +4,21 @@ years:
       - title: Fantaghirò 3
         url: "https://it.wikipedia.org/wiki/Fantaghirò_3"
         subtitles:
+          - Parte 2
+        date: 2026-12-14
+        rating: 4
+        creators:
+          - name: Lamberto Bava
+            url: "https://it.wikipedia.org/wiki/Lamberto_Bava"
+        language: Italian
+        year: 1993
+        genres:
+          - adventure
+          - fantasy
+          - romance
+      - title: Fantaghirò 3
+        url: "https://it.wikipedia.org/wiki/Fantaghirò_3"
+        subtitles:
           - Parte 1
         date: 2026-12-10
         rating: 4
