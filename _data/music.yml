@@ -1,6 +1,17 @@
 years:
   - label: 2026
     entries:
+      - title: "#PRONTOACORRERE"
+        url: "https://it.wikipedia.org/wiki/Pronto_a_correre"
+        cover: /assets/images/covers/prontoacorrere.jpg
+        date: 2026-12-15
+        rating: 4
+        artists:
+          - name: Marco Mengoni
+            url: "https://en.wikipedia.org/wiki/Marco_Mengoni"
+        year: 2013
+        genres:
+          - pop rock
       - title: Gloria
         url: "https://it.wikipedia.org/wiki/Gloria_(album_Umberto_Tozzi)"
         cover: /assets/images/covers/gloria-tozzi.jpg
