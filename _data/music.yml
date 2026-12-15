@@ -1,11 +1,22 @@
 years:
   - label: 2026
     entries:
+      - title: Gloria
+        url: "https://it.wikipedia.org/wiki/Gloria_(album_Umberto_Tozzi)"
+        cover: /assets/images/covers/gloria-tozzi.jpg
+        date: 2026-12-15
+        rating: 3
+        artists:
+          - name: Umberto Tozzi
+            url: "https://en.wikipedia.org/wiki/Umberto_Tozzi"
+        year: 1979
+        genres:
+          - pop
       - title: Tozzi
         url: "https://it.wikipedia.org/wiki/Tozzi_(album)"
         cover: /assets/images/covers/tozzi.jpg
         date: 2026-12-15
-        rating: 4
+        rating: 3
         artists:
           - name: Umberto Tozzi
             url: "https://en.wikipedia.org/wiki/Umberto_Tozzi"
