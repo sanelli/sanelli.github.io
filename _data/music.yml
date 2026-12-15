@@ -1,6 +1,17 @@
 years:
   - label: 2026
     entries:
+      - title: Tozzi
+        url: "https://it.wikipedia.org/wiki/Tozzi_(album)"
+        cover: /assets/images/covers/tozzi.jpg
+        date: 2026-12-15
+        rating: 4
+        artists:
+          - name: Umberto Tozzi
+            url: "https://en.wikipedia.org/wiki/Umberto_Tozzi"
+        year: 1980
+        genres:
+          - pop
       - title: Un'estate al mare / Bing Bang Being
         url: "https://it.wikipedia.org/wiki/Un%27estate_al_mare/Bing_Bang_Being"
         cover: /assets/images/covers/unestate-al-mare-bing-bang-being.jpg
