@@ -1,6 +1,22 @@
 years:
   - label: 2026
     entries:
+      - title: Tension
+        url: "https://en.wikipedia.org/wiki/Tension_(Kylie_Minogue_album)"
+        cover: /assets/images/covers/tension.jpg
+        date: 2026-12-16
+        rating: 4
+        artists:
+          - name: Kylie Minogue
+            url: "https://en.wikipedia.org/wiki/Kylie_Minogue"
+        year: 2023
+        genres:
+          - pop
+          - dance-pop
+          - disco
+          - electronic
+          - EDM
+          - synth-pop
       - title: Tension II
         url: "https://en.wikipedia.org/wiki/Tension_II"
         cover: /assets/images/covers/tension-ii.jpg
