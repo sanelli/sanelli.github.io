@@ -1,6 +1,18 @@
 years:
   - label: 2026
     entries:
+      - title: Tension II
+        url: "https://en.wikipedia.org/wiki/Tension_II"
+        cover: /assets/images/covers/tension-ii.jpg
+        date: 2026-12-16
+        rating: 5
+        artists:
+          - name: Kylie Minogue
+            url: "https://en.wikipedia.org/wiki/Kylie_Minogue"
+        year: 2024
+        genres:
+          - dance-pop
+          - electronic
       - title: "#PRONTOACORRERE"
         url: "https://it.wikipedia.org/wiki/Pronto_a_correre"
         cover: /assets/images/covers/prontoacorrere.jpg
