@@ -1,6 +1,20 @@
 years:
   - label: 2026
     entries:
+      - title: Disco
+        url: "https://en.wikipedia.org/wiki/Disco_(Kylie_Minogue_album)"
+        cover: /assets/images/covers/disco-kylie.jpg
+        date: 2026-12-17
+        rating: 2
+        artists:
+          - name: Kylie Minogue
+            url: "https://en.wikipedia.org/wiki/Kylie_Minogue"
+        year: 2020
+        genres:
+          - disco
+          - dance-pop
+          - synth-pop
+          - electropop
       - title: Tension
         url: "https://en.wikipedia.org/wiki/Tension_(Kylie_Minogue_album)"
         cover: /assets/images/covers/tension.jpg
