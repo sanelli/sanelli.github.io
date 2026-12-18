@@ -1,4 +1,16 @@
 current:
+  - title: Perfection
+    cover: /assets/images/covers/perfection-latronico.jpg
+    url: "https://en.wikipedia.org/wiki/Perfection_(novel)"
+    subtitles:
+      - Le perfezioni
+    authors:
+      - name: Vincenzo Latronico
+        url: "https://en.wikipedia.org/wiki/Vincenzo_Latronico"
+    language: Italian
+    year: 2022
+    genres:
+      - literary fiction
   - title: Hands-On Large Language Models
     cover: /assets/images/covers/hands-on-large-language-models.png
     url: "https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/"
@@ -16,6 +28,7 @@ years:
   - label: 2026
     entries:
       - title: La canzone di Susannah
+        cover: /assets/images/covers/la-canzone-di-susannah-sperling.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower_VI:_Song_of_Susannah"
         subtitles:
           - "The Dark Tower VI: Song of Susannah"
@@ -95,6 +108,7 @@ years:
           - mecha
           - sword and sorcery
       - title: I lupi del Calla
+        cover: /assets/images/covers/i-lupi-del-calla-sperling.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower_V:_Wolves_of_the_Calla"
         subtitles:
           - "The Dark Tower V: Wolves of the Calla"
@@ -227,6 +241,7 @@ years:
           - magical realism
           - picaresque novel
       - title: La sfera del buio
+        cover: /assets/images/covers/la-sfera-del-buio-sperling.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower_IV:_Wizard_and_Glass"
         subtitles:
           - "The Dark Tower IV: Wizard and Glass"
@@ -314,6 +329,7 @@ years:
           - magical girl
           - manga
       - title: Terre desolate
+        cover: /assets/images/covers/terre-desolate-sperling.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower_III:_The_Waste_Lands"
         subtitles:
           - "The Dark Tower III: The Waste Lands"
@@ -367,6 +383,7 @@ years:
         genres:
           - novel
       - title: La chiamata dei tre
+        cover: /assets/images/covers/la-chiamata-dei-tre-sperling.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower_II:_The_Drawing_of_the_Three"
         subtitles:
           - "The Dark Tower II: The Drawing of the Three"
@@ -479,6 +496,7 @@ years:
           - magical girl
           - manga
       - title: "L'ultimo cavaliere"
+        cover: /assets/images/covers/lultimo-cavaliere-sperling.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower:_The_Gunslinger"
         subtitles:
           - "The Dark Tower: The Gunslinger"
@@ -1611,6 +1629,7 @@ backlog:
       - adventure
       - historical
   - title: La leggenda del vento
+    cover: /assets/images/covers/la-leggenda-del-vento-sperling.jpg
     url: "https://en.wikipedia.org/wiki/The_Wind_Through_the_Keyhole"
     subtitles:
       - "The Dark Tower: The Wind Through the Keyhole"
@@ -1645,7 +1664,7 @@ backlog:
       - historical
       - novel
   - title: La Torre Nera
-    cover: /assets/images/covers/la-torre-nera.jpg
+    cover: /assets/images/covers/la-torre-nera-sperling.jpg
     url: "https://en.wikipedia.org/wiki/The_Dark_Tower_(novel)"
     subtitles:
       - "The Dark Tower VII: The Dark Tower"
@@ -1709,17 +1728,6 @@ backlog:
     genres:
       - autobiography
       - graphic novel
-  - title: Perfection
-    url: "https://en.wikipedia.org/wiki/Perfection_(novel)"
-    subtitles:
-      - Le perfezioni
-    authors:
-      - name: Vincenzo Latronico
-        url: "https://en.wikipedia.org/wiki/Vincenzo_Latronico"
-    language: English
-    year: 2022
-    genres:
-      - novel
   - title: Piccole donne
     url: "https://it.wikipedia.org/wiki/Piccole_donne"
     subtitles:
