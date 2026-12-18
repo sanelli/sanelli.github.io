@@ -1,6 +1,21 @@
 years:
   - label: 2026
     entries:
+      - title: Title
+        url: "https://en.wikipedia.org/wiki/Title_(EP)"
+        cover: /assets/images/covers/title-ep.jpg
+        subtitles:
+          - EP
+        date: 2026-12-18
+        rating: 4
+        artists:
+          - name: Meghan Trainor
+            url: "https://en.wikipedia.org/wiki/Meghan_Trainor"
+        year: 2014
+        genres:
+          - doo-wop
+          - "R&B"
+          - pop
       - title: Treat Myself
         url: "https://en.wikipedia.org/wiki/Treat_Myself"
         cover: /assets/images/covers/treat-myself.jpg
