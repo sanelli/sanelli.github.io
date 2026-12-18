@@ -1,6 +1,20 @@
 years:
   - label: 2026
     entries:
+      - title: Treat Myself
+        url: "https://en.wikipedia.org/wiki/Treat_Myself"
+        cover: /assets/images/covers/treat-myself.jpg
+        date: 2026-12-18
+        rating: 4
+        artists:
+          - name: Meghan Trainor
+            url: "https://en.wikipedia.org/wiki/Meghan_Trainor"
+        year: 2020
+        genres:
+          - pop
+          - doo-wop
+          - funk
+          - "R&B"
       - title: Disco
         url: "https://en.wikipedia.org/wiki/Disco_(Kylie_Minogue_album)"
         cover: /assets/images/covers/disco-kylie.jpg
