@@ -226,7 +226,7 @@ blockquote.verse p + p {
 }
 
 .site-nav .nav-lists-menu .page-link:not(.is-current) .icon {
-  color: var(--text-muted);
+  color: var(--brand);
 }
 
 .page-link {
@@ -252,21 +252,31 @@ blockquote.verse p + p {
 .icon.icon-lovelace { color: #38bdf8; }
 .icon.icon-libadalang-tools { color: #fbbf24; }
 .icon.icon-treeshade { color: #4ade80; }
+.post-title .icon.icon-work,
+.post-link .icon.icon-work { color: #818cf8; }
+.post-title .icon.icon-portfolio,
+.post-link .icon.icon-portfolio { color: #22c55e; }
+.post-title .icon.icon-posts,
+.post-link .icon.icon-posts { color: #fb923c; }
+.post-title .icon.icon-books,
+.post-link .icon.icon-books { color: #fbbf24; }
+.post-title .icon.icon-manga,
+.post-link .icon.icon-manga { color: #22d3ee; }
+.post-title .icon.icon-music,
+.post-link .icon.icon-music { color: #f472b6; }
+.post-title .icon.icon-movies,
+.post-link .icon.icon-movies { color: #c084fc; }
+.post-title .icon.icon-games,
+.post-link .icon.icon-games { color: #ef4444; }
+.post-title .icon.icon-theater,
+.post-link .icon.icon-theater { color: #10b981; }
 .post-title .icon.icon-travels,
 .post-link .icon.icon-travels { color: #a16207; }
 .icon.icon-website { color: #f43f5e; }
 .post-title .icon.icon-website,
 .post-link .icon.icon-website { color: #f43f5e; }
-.layout-post .post-title .icon.icon-portfolio,
-.post-link .icon.icon-portfolio { color: #22c55e; }
-.layout-post .post-title .icon.icon-music,
-.post-link .icon.icon-music { color: #f472b6; }
 .post-title .icon.icon-pencil,
 .post-link .icon.icon-pencil { color: #e07a5f; }
-.layout-post .post-title .icon.icon-games,
-.post-link .icon.icon-games { color: #ef4444; }
-.layout-post .post-title .icon.icon-movies,
-.post-link .icon.icon-movies { color: #c084fc; }
 .icon.icon-spotify { color: #1ed760; }
 .icon.icon-youtube-music { color: #ff0033; }
 .icon.icon-apple-music { color: #fc3c44; }
