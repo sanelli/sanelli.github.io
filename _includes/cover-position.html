@@ -1,0 +1,22 @@
+{%- comment -%}
+  Sets `cover_position` for books/manga thumbnails (object-position only).
+  Requires: include.kind, include.item
+{%- endcomment -%}
+{%- assign cover_position = nil -%}
+{%- assign kind = include.kind -%}
+{%- assign item = include.item -%}
+{%- if kind == "books" or kind == "manga" -%}
+  {%- if item.cover_position -%}
+    {%- assign cover_position = item.cover_position -%}
+  {%- elsif site.data.cover_positions -%}
+    {%- if item.cover -%}
+      {%- assign cover_position = site.data.cover_positions.paths[item.cover] -%}
+      {%- if cover_position == nil -%}
+        {%- assign cover_position = site.data.cover_positions.urls[item.cover] -%}
+      {%- endif -%}
+    {%- endif -%}
+    {%- if cover_position == nil and item.url and site.data.cover_positions.wiki -%}
+      {%- assign cover_position = site.data.cover_positions.wiki[item.url] -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}

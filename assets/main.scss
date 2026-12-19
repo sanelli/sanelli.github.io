@@ -2147,6 +2147,11 @@ table.media-table .media-card a {
   object-fit: cover;
 }
 
+/* Books and manga only: nudge portrait covers so titles are less often cropped (overridden per cover). */
+.media-card-cover--print img {
+  object-position: 50% 12%;
+}
+
 .media-card-cover img[data-cover-state="ready"] {
   display: block;
 }

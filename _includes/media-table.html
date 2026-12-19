@@ -120,11 +120,12 @@
         <p class="media-month-label" aria-hidden="true">{{ item.date | date: "%B" }}</p>
         {%- endif -%}
         <div class="media-card-body">
-          <div class="media-card-cover">
+          {%- include cover-position.html kind=kind item=item -%}
+          <div class="media-card-cover{% if kind == 'books' or kind == 'manga' %} media-card-cover--print{% endif %}">
             {%- if item.cover -%}
-            <img alt="{{ item.title | escape }}" width="96" height="96" src="{{ item.cover | relative_url }}" data-cover-state="ready" decoding="async">
+            <img alt="{{ item.title | escape }}" width="96" height="96" src="{{ item.cover | relative_url }}" data-cover-state="ready" decoding="async"{% if cover_position %} style="object-position: {{ cover_position }};"{% endif %}>
             {%- else -%}
-            <img alt="{{ item.title | escape }}" width="96" height="96" data-cover-from="{{ item.url }}" decoding="async">
+            <img alt="{{ item.title | escape }}" width="96" height="96" data-cover-from="{{ item.url }}" decoding="async"{% if cover_position %} style="object-position: {{ cover_position }};"{% endif %}>
             {%- endif -%}
           </div>
           <div class="media-card-main">
