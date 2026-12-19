@@ -6,7 +6,7 @@
 {%- if kind == "travels" -%}{%- assign title_label = "Trip" -%}{%- endif -%}
 {%- if kind == "theater" -%}{%- assign title_label = "Show" -%}{%- endif -%}
 {%- assign people_label = "" -%}
-{%- if kind == "books" -%}{%- assign people_label = "Author(s)" -%}
+{%- if kind == "books" or kind == "manga" -%}{%- assign people_label = "Author(s)" -%}
 {%- elsif kind == "games" -%}{%- assign people_label = "Developer(s)" -%}
 {%- elsif kind == "movies" -%}{%- assign people_label = "Created by" -%}
 {%- elsif kind == "music" -%}{%- assign people_label = "Artist" -%}
@@ -14,7 +14,7 @@
 {%- elsif kind == "theater" -%}{%- assign people_label = "Venue" -%}
 {%- endif -%}
 {%- assign year_label = "Release year" -%}
-{%- if kind == "books" -%}{%- assign year_label = "Published year" -%}{%- endif -%}
+{%- if kind == "books" or kind == "manga" -%}{%- assign year_label = "Published year" -%}{%- endif -%}
 <div class="media-table-wrap">
 <table class="media-table media-table--{{ include.mode }}{% if rated %} media-table--month-gaps{% endif %}">
   <tbody>
@@ -48,7 +48,7 @@
       <td data-label="Rating" data-sort="{{ item.rating }}">{%- if item.rating != nil and item.rating > 0 -%}<span class="media-rating" data-sort="{{ item.rating }}">{%- for i in (1..item.rating) -%}⭐️{%- endfor -%}</span>{%- endif -%}</td>
       {%- endif -%}
       <td data-label="{{ title_label }}">{%- include_cached media-title.html item=item -%}</td>
-      {%- if kind == "books" -%}
+      {%- if kind == "books" or kind == "manga" -%}
       <td data-label="{{ people_label }}">{%- include_cached media-people.html people=item.authors -%}</td>
       <td data-label="Language" data-sort="{{ item.language }}">{%- include_cached media-language.html language=item.language -%}</td>
       {%- elsif kind == "games" -%}
@@ -74,7 +74,7 @@
       {%- assign byline_icon = "" -%}
       {%- assign logged_verb = "Seen" -%}
       {%- assign activity_icon = "film" -%}
-      {%- if kind == "books" -%}
+      {%- if kind == "books" or kind == "manga" -%}
         {%- assign byline_people = item.authors -%}
         {%- assign byline_verb = "Written by" -%}
         {%- assign byline_icon = "pen" -%}

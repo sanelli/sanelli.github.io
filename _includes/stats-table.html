@@ -44,7 +44,7 @@
     {%- for year in rows -%}
       {%- if year == "" -%}{%- continue -%}{%- endif -%}
       {%- include stats-count.html data=site.data.books year=year unique_key="title" exclude_manga=true -%}{%- assign books_n = stats_count -%}
-      {%- include stats-count.html data=site.data.books year=year only_manga=true -%}{%- assign manga_n = stats_count -%}
+      {%- include stats-count.html data=site.data.manga year=year -%}{%- assign manga_n = stats_count -%}
       {%- include stats-count.html data=site.data.music year=year skip_subtitle="Single" -%}{%- assign music_n = stats_count -%}
       {%- include stats-count.html data=site.data.music year=year only_subtitle="Single" -%}{%- assign singles_n = stats_count -%}
       {%- include stats-count.html data=site.data.games year=year unique_key="title" -%}{%- assign games_n = stats_count -%}

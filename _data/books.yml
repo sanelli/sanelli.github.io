@@ -42,41 +42,6 @@ years:
         genres:
           - dark fantasy
           - science fiction
-      - title: Magic Knight Rayearth
-        cover: /assets/images/covers/magic-knight-rayearth-part2-book3.jpg
-        url: "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
-        subtitles:
-          - "PART TWO: BOOK THREE"
-        date: 2026-12-06
-        rating: 4
-        series_final: true
-        authors:
-          - name: CLAMP
-            url: "https://en.wikipedia.org/wiki/Clamp_(manga_artists)"
-        language: English
-        year: 1995
-        genres:
-          - isekai
-          - manga
-          - mecha
-          - sword and sorcery
-      - title: Magic Knight Rayearth
-        cover: /assets/images/covers/magic-knight-rayearth-part2-book2.jpg
-        url: "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
-        subtitles:
-          - "PART TWO: BOOK TWO"
-        date: 2026-11-24
-        rating: 4
-        authors:
-          - name: CLAMP
-            url: "https://en.wikipedia.org/wiki/Clamp_(manga_artists)"
-        language: English
-        year: 1995
-        genres:
-          - isekai
-          - manga
-          - mecha
-          - sword and sorcery
       - title: Game Changer
         cover: /assets/images/covers/game-changer.jpg
         date: 2026-11-23
@@ -90,23 +55,6 @@ years:
           - gay
           - romance
           - sport
-      - title: Magic Knight Rayearth
-        cover: /assets/images/covers/magic-knight-rayearth-part2-book1.jpg
-        url: "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
-        subtitles:
-          - "PART TWO: BOOK ONE"
-        date: 2026-10-31
-        rating: 5
-        authors:
-          - name: CLAMP
-            url: "https://en.wikipedia.org/wiki/Clamp_(manga_artists)"
-        language: English
-        year: 1995
-        genres:
-          - isekai
-          - manga
-          - mecha
-          - sword and sorcery
       - title: I lupi del Calla
         cover: /assets/images/covers/i-lupi-del-calla-2003.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower_V:_Wolves_of_the_Calla"
@@ -122,72 +70,6 @@ years:
         genres:
           - dark fantasy
           - science fiction
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-12.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 12 (Act 55 - Act 60)
-          - 美少女戦士セーラームーン
-        date: 2026-10-07
-        rating: 4
-        series_final: true
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1997
-        genres:
-          - magical girl
-          - manga
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-11.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 11 (Act 50 - Act 54)
-          - 美少女戦士セーラームーン
-        date: 2026-10-02
-        rating: 3
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1997
-        genres:
-          - magical girl
-          - manga
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-10.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 10 (Act 45 - Act 49)
-          - 美少女戦士セーラームーン
-        date: 2026-10-01
-        rating: 3
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1997
-        genres:
-          - magical girl
-          - manga
-      - title: YuYu Hakusho
-        cover: /assets/images/covers/yuyu-hakusho-vol-01.jpg
-        url: "https://en.wikipedia.org/wiki/YuYu_Hakusho"
-        subtitles:
-          - Volume 1 (chapters 1 - 8)
-          - 幽☆遊☆白書
-        date: 2026-09-30
-        rating: 4
-        authors:
-          - name: Yoshihiro Togashi
-            url: "https://en.wikipedia.org/wiki/Yoshihiro_Togashi"
-        language: English
-        year: 1991
-        genres:
-          - adventure
-          - supernatural
-          - manga
       - title: The Commitments
         url: "https://en.wikipedia.org/wiki/The_Commitments_(novel)"
         date: 2026-09-13
@@ -212,22 +94,6 @@ years:
         genres:
           - autobiography
           - travel
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-09.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 9 (Act 40 - Act 44)
-          - 美少女戦士セーラームーン
-        date: 2026-08-17
-        rating: 5
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1995
-        genres:
-          - magical girl
-          - manga
       - title: Paul Takes the Form of a Mortal Girl
         url: "https://en.wikipedia.org/wiki/Paul_Takes_the_Form_of_a_Mortal_Girl"
         date: 2026-08-15
@@ -255,22 +121,6 @@ years:
         genres:
           - dark fantasy
           - science fiction
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-08.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 8 (Act 36 - Act 39)
-          - 美少女戦士セーラームーン
-        date: 2026-07-08
-        rating: 4
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1995
-        genres:
-          - magical girl
-          - manga
       - title: Heated Rivalry
         cover: /assets/images/covers/heated-rivalry.jpg
         url: "https://en.wikipedia.org/wiki/Heated_Rivalry_(novel)"
@@ -312,22 +162,6 @@ years:
         year: 2006
         genres:
           - short story collection
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-07.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 7 (Act 31 - Act 35)
-          - 美少女戦士セーラームーン
-        date: 2026-05-30
-        rating: 4
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1995
-        genres:
-          - magical girl
-          - manga
       - title: Terre desolate
         cover: /assets/images/covers/terre-desolate-superbest.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower_III:_The_Waste_Lands"
@@ -343,22 +177,6 @@ years:
         genres:
           - dark fantasy
           - science fiction
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-06.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 6 (Act 27 - Act 30)
-          - 美少女戦士セーラームーン
-        date: 2026-05-17
-        rating: 5
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1994
-        genres:
-          - magical girl
-          - manga
       - title: "Giovanni's Room"
         url: "https://en.wikipedia.org/wiki/Giovanni%27s_Room"
         date: 2026-05-02
@@ -413,22 +231,6 @@ years:
           - LGBT
           - romance
           - young adult
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-05.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 5 (Act 22 - Act 26)
-          - 美少女戦士セーラームーン
-        date: 2026-04-04
-        rating: 5
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1994
-        genres:
-          - magical girl
-          - manga
       - title: Oceano mare
         url: "https://en.wikipedia.org/wiki/Ocean_Sea_(novel)"
         date: 2026-04-03
@@ -451,22 +253,6 @@ years:
         year: 1937
         genres:
           - episodic novella
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-04.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 4 (Act 17 - Act 21)
-          - 美少女戦士セーラームーン
-        date: 2026-03-24
-        rating: 3
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1993
-        genres:
-          - magical girl
-          - manga
       - title: "L'isola di Arturo"
         url: "https://en.wikipedia.org/wiki/L%27isola_di_Arturo"
         date: 2026-03-23
@@ -479,22 +265,6 @@ years:
         genres:
           - bildungsroman
           - novel
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-03.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 3 (Act 12 - Act 16)
-          - 美少女戦士セーラームーン
-        date: 2026-03-16
-        rating: 5
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1993
-        genres:
-          - magical girl
-          - manga
       - title: "L'ultimo cavaliere"
         cover: /assets/images/covers/lultimo-cavaliere-bestseller.jpg
         url: "https://en.wikipedia.org/wiki/The_Dark_Tower:_The_Gunslinger"
@@ -524,22 +294,6 @@ years:
           - fantasy
           - metafiction
           - romance
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-02.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 2 (Act 7 - Act 11)
-          - 美少女戦士セーラームーン
-        date: 2026-03-08
-        rating: 4
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1992
-        genres:
-          - magical girl
-          - manga
       - title: "L'ombra dello scorpione"
         url: "https://it.wikipedia.org/wiki/L%27ombra_dello_scorpione"
         subtitles:
@@ -554,22 +308,6 @@ years:
         genres:
           - dark fantasy
           - post-apocalyptic
-      - title: Pretty Guardian Sailor Moon
-        cover: /assets/images/covers/pretty-guardian-sailor-moon-vol-01.jpg
-        url: "https://en.wikipedia.org/wiki/Sailor_Moon"
-        subtitles:
-          - Volume 1 (Act 1 - Act 6)
-          - 美少女戦士セーラームーン
-        date: 2026-01-06
-        rating: 4
-        authors:
-          - name: Naoko Takeuchi
-            url: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
-        language: Italian
-        year: 1992
-        genres:
-          - magical girl
-          - manga
   - label: 2025
     entries:
       - title: Building Event-Driven Microservices
@@ -583,57 +321,6 @@ years:
         year: 2020
         genres:
           - tech
-      - title: Magic Knight Rayearth
-        cover: /assets/images/covers/magic-knight-rayearth-part1-book3.jpg
-        url: "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
-        subtitles:
-          - "PART ONE: BOOK THREE"
-        date: 2025-10-25
-        rating: 5
-        authors:
-          - name: CLAMP
-            url: "https://en.wikipedia.org/wiki/Clamp_(manga_artists)"
-        language: English
-        year: 1993
-        genres:
-          - isekai
-          - manga
-          - mecha
-          - sword and sorcery
-      - title: Magic Knight Rayearth
-        cover: /assets/images/covers/magic-knight-rayearth-part1-book2.jpg
-        url: "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
-        subtitles:
-          - "PART ONE: BOOK TWO"
-        date: 2025-10-24
-        rating: 4
-        authors:
-          - name: CLAMP
-            url: "https://en.wikipedia.org/wiki/Clamp_(manga_artists)"
-        language: English
-        year: 1993
-        genres:
-          - isekai
-          - manga
-          - mecha
-          - sword and sorcery
-      - title: Magic Knight Rayearth
-        cover: /assets/images/covers/magic-knight-rayearth-part1-book1.jpg
-        url: "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
-        subtitles:
-          - "PART ONE: BOOK ONE"
-        date: 2025-10-23
-        rating: 4
-        authors:
-          - name: CLAMP
-            url: "https://en.wikipedia.org/wiki/Clamp_(manga_artists)"
-        language: English
-        year: 1993
-        genres:
-          - isekai
-          - manga
-          - mecha
-          - sword and sorcery
       - title: Good Omens
         url: "https://en.wikipedia.org/wiki/Good_Omens"
         date: 2025-10-12

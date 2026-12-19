@@ -22,7 +22,7 @@ title: Stefano Anelli
 email: projects@stefano.ie
 description: >-
   Millennial software engineer from Italy, living in Ireland.
-  C# and .NET, open-source tools, and lists of books, games, movies, music, and travels.
+  C# and .NET, open-source tools, and lists of books, manga, games, movies, music, and travels.
 lang: en
 author: Stefano Anelli
 logo: /assets/images/stefano.jpg
@@ -85,6 +85,7 @@ header_pages:
   - portfolio.markdown
   - posts.markdown
   - books.markdown
+  - manga.markdown
   - music.md
   - movies.markdown
   - games.markdown

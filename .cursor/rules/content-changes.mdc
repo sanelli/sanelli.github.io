@@ -9,7 +9,7 @@ English, first person, plain. No emoji in titles. Do not invent credits, lyrics,
 
 ## Media lists
 
-Edit `_data/books.yml`, `music.yml`, `movies.yml`, or `games.yml`. Put the entry in the matching `years` group (`label: YYYY`), **newest date first**. Use `current:` only for in-progress books/games.
+Edit `_data/books.yml`, `manga.yml`, `music.yml`, `movies.yml`, or `games.yml`. Put the entry in the matching `years` group (`label: YYYY`), **newest date first**. Use `current:` only for in-progress books/games.
 
 Shared fields: `title`, Wikipedia `url` when it exists, `date` (YYYY-MM-DD, the day Stefano finished/listened/watched/played), `rating` (1–5), `year` (work year), `genres` (lowercase; quote keys like `"R&B"`). Genre chips link via `_data/genre_urls.yml` (exact key → Wikipedia article); unlisted genres fall back to a Wikipedia search. Optional `cover:` when Wikipedia has no usable page image: a file under `assets/images/covers/` (e.g. `/assets/images/covers/isola-di-arturo.jpg`) or a full `https://` URL. Do not invent covers.
 
@@ -30,7 +30,8 @@ For multi-volume manga, comics, or anime-related book entries, **always** set an
 - Prefer a local file under `assets/images/covers/` named with series + volume (e.g. `/assets/images/covers/pretty-guardian-sailor-moon-vol-07.jpg`, `/assets/images/covers/magic-knight-rayearth-part2-book1.jpg`).
 - Verify the image shows the correct volume number / part label before wiring it in.
 
-- Books: `authors: [{name, url}]`, `language`. Manga/comics (multi-volume): same `title` for every volume, volume label in `subtitles` (e.g. Sailor Moon, Magic Knight Rayearth). On `/stats/`, prose books and manga/comics are separate columns: **Books read** excludes manga/comics; **Manga read** counts every manga/comics volume logged that year (in-progress series included). Still set `series_final: true` on the last volume/chapter when a series is finished (and on complete single-volume manga/comics) so finished series stay marked in the data.
+- Books: `authors: [{name, url}]`, `language`. Prose books stay in `_data/books.yml`.
+- Manga: same book fields, stored in `_data/manga.yml`, and shown on `/manga/`. Multi-volume series keep the same `title` for every volume, with the volume label in `subtitles` (e.g. Sailor Moon, Magic Knight Rayearth). On `/stats/`, **Books read** counts prose books; **Manga read** counts every manga volume logged that year. Still set `series_final: true` on the last volume when a series is finished (and on complete single-volume manga) so finished series stay marked in the data.
 - Music: `artists: [{name, url}]`. Mark singles with `subtitles: [Single]` (shown on the list, skipped in yearly stats).
 - Movies: `creators: [{name, url}]` (director), `language`
 - Games: `developers`, `publishers`, `console: {name, url}`. Same title with ending names in `subtitles` counts as one game in stats. Give DLC its own title (or `subtitles: [DLC]`) so it counts as a different game.
@@ -89,4 +90,4 @@ Taken: mappa `#2dd4bf`, todo `#f4b942`, prettycode `#a78bfa`, blocchi `#60a5fa`,
 
 The header marks the active section with `page-link--{icon} is-current` and a 2px inset underline in that section’s accent. Wire via `_includes/header.html` + `include_cached header.html current_url=page.url` in `_layouts/default.html` (the `current_url` param is required so the cached header differs per page).
 
-Underline accents (do not reuse casually): Career/work `#818cf8`, Portfolio `#22c55e`, Posts `#fb923c`, Books `#fbbf24`, Music `#f472b6`, Movies `#c084fc`, Games `#ef4444`, Theater `#10b981`, Travels `#a16207`.
+Underline accents (do not reuse casually): Career/work `#818cf8`, Portfolio `#22c55e`, Posts `#fb923c`, Books `#fbbf24`, Manga `#22d3ee`, Music `#f472b6`, Movies `#c084fc`, Games `#ef4444`, Theater `#10b981`, Travels `#a16207`.

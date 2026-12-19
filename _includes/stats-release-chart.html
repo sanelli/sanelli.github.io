@@ -3,12 +3,15 @@
 {%- for group in site.data.books.years -%}
   {%- for entry in group.entries -%}
     {%- unless entry.year -%}{%- continue -%}{%- endunless -%}
-    {%- assign release_kind = "Books" -%}
-    {%- if entry.genres contains "manga" or entry.genres contains "comics" -%}
-      {%- assign release_kind = "Manga" -%}
-    {%- endif -%}
     {%- unless first_entry -%},{%- endunless -%}{%- assign first_entry = false -%}
-    {"kind":{{ release_kind | jsonify }},"year":{{ entry.year }},"title":{{ entry.title | jsonify }}{%- if entry.subtitles -%},"subtitles":{{ entry.subtitles | jsonify }}{%- endif -%}{%- unless release_kind == "Manga" -%},"unique":"title"{%- endunless -%}}
+    {"kind":"Books","year":{{ entry.year }},"title":{{ entry.title | jsonify }}{%- if entry.subtitles -%},"subtitles":{{ entry.subtitles | jsonify }}{%- endif -%},"unique":"title"}
+  {%- endfor -%}
+{%- endfor -%}
+{%- for group in site.data.manga.years -%}
+  {%- for entry in group.entries -%}
+    {%- unless entry.year -%}{%- continue -%}{%- endunless -%}
+    {%- unless first_entry -%},{%- endunless -%}{%- assign first_entry = false -%}
+    {"kind":"Manga","year":{{ entry.year }},"title":{{ entry.title | jsonify }}{%- if entry.subtitles -%},"subtitles":{{ entry.subtitles | jsonify }}{%- endif -%}}
   {%- endfor -%}
 {%- endfor -%}
 {%- for group in site.data.music.years -%}
