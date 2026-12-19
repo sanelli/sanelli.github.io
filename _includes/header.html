@@ -2,6 +2,7 @@
   <div class="wrapper">
     {%- assign default_paths = site.pages | map: "path" -%}
     {%- assign page_paths = site.header_pages | default: default_paths -%}
+    {%- assign list_icons = "books manga music movies games theater travels" | split: " " -%}
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
 
     {%- if page_paths -%}
@@ -16,33 +17,52 @@
       </label>
 
       <div class="trigger">
+        {%- assign lists_current = false -%}
+        {%- assign lists_icon = "" -%}
         {%- for path in page_paths -%}
-          {%- assign my_page = site.pages | where: "path", path | first -%}
-          {%- unless my_page -%}
-            {%- assign header_slug = path | split: "/" | last | split: "." | first -%}
-            {%- assign header_url = "/" | append: header_slug | append: "/" -%}
-            {%- assign header_url_index = header_url | append: "index.html" -%}
-            {%- assign my_page = site.pages | where: "url", header_url | first -%}
-            {%- unless my_page -%}
-              {%- assign my_page = site.pages | where: "url", header_url_index | first -%}
-            {%- endunless -%}
-          {%- endunless -%}
-          {%- if my_page.title -%}
-          {%- assign link_url = my_page.url | replace: 'index.html', '' -%}
-          {%- assign raw_current = include.current_url | default: page.url -%}
-          {%- assign current_url = raw_current | replace: 'index.html', '' -%}
-          {%- assign is_current = false -%}
-          {%- if link_url == current_url -%}
-            {%- assign is_current = true -%}
-          {%- elsif my_page.icon == "posts" -%}
-            {%- assign current_prefix = current_url | slice: 0, link_url.size -%}
-            {%- if current_prefix == link_url -%}
-              {%- assign is_current = true -%}
-            {%- endif -%}
-          {%- endif -%}
-          <a class="page-link page-link--{{ my_page.icon }}{% if is_current %} is-current{% endif %}"{% if is_current %} aria-current="page"{% endif %} href="{{ link_url | relative_url }}">{%- include_cached icon.html name=my_page.icon -%}<span class="page-link-label">{{ my_page.title | escape }}</span></a>
+          {%- include nav-link.html path=path current_url=include.current_url render=false -%}
+          {%- if nav_link_rendered and list_icons contains nav_link_icon and nav_link_current -%}
+            {%- assign lists_current = true -%}
+            {%- assign lists_icon = nav_link_icon -%}
           {%- endif -%}
         {%- endfor -%}
+
+        {%- for path in page_paths -%}
+          {%- include nav-link.html path=path current_url=include.current_url render=false -%}
+          {%- if nav_link_rendered -%}
+            {%- unless list_icons contains nav_link_icon -%}
+              {%- include nav-link.html path=path current_url=include.current_url -%}
+            {%- endunless -%}
+          {%- endif -%}
+        {%- endfor -%}
+
+        <details class="nav-lists">
+          <summary class="page-link page-link--lists{% if lists_current %} is-current page-link--{{ lists_icon }}{% endif %}"{% if lists_current %} aria-current="true"{% endif %}>
+            {%- if lists_current -%}
+            {%- include_cached icon.html name=lists_icon -%}
+            {%- else -%}
+            {%- include_cached icon.html name="lists" -%}
+            {%- endif -%}
+            <span class="page-link-label">Lists</span>
+          </summary>
+          <div class="nav-lists-menu">
+            {%- for path in page_paths -%}
+              {%- include nav-link.html path=path current_url=include.current_url render=false -%}
+              {%- if nav_link_rendered and list_icons contains nav_link_icon -%}
+                {%- include nav-link.html path=path current_url=include.current_url -%}
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+        </details>
+
+        <div class="nav-lists-mobile">
+          {%- for path in page_paths -%}
+            {%- include nav-link.html path=path current_url=include.current_url render=false -%}
+            {%- if nav_link_rendered and list_icons contains nav_link_icon -%}
+              {%- include nav-link.html path=path current_url=include.current_url -%}
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
       </div>
     </nav>
     {%- endif -%}

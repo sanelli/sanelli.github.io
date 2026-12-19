@@ -12,6 +12,9 @@ $grey-color-dark:  #c8c8c8;
 $base-font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 $heading-font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 $on-palm: 1023px;
+$content-box: calc(890px - 30px * 2);
+$content-box-rail: calc(890px - 30px * 2 + 9.5rem + 1.15rem);
+$content-box-list: calc(890px - 30px * 2 - 2rem);
 
 @import "minima";
 
@@ -147,12 +150,22 @@ a:hover {
 .site-nav .page-link--portfolio.is-current .icon { color: #22c55e; }
 .site-nav .page-link--posts.is-current .icon { color: #fb923c; }
 .site-nav .page-link--books.is-current .icon { color: #fbbf24; }
-.site-nav .page-link--manga.is-current .icon { color: var(--brand); }
+.site-nav .page-link--manga.is-current .icon { color: #22d3ee; }
 .site-nav .page-link--music.is-current .icon { color: #f472b6; }
 .site-nav .page-link--movies.is-current .icon { color: #c084fc; }
 .site-nav .page-link--games.is-current .icon { color: #ef4444; }
 .site-nav .page-link--theater.is-current .icon { color: #10b981; }
 .site-nav .page-link--travels.is-current .icon { color: #a16207; }
+.site-nav .page-link--lists.is-current.page-link--work .icon { color: #818cf8; }
+.site-nav .page-link--lists.is-current.page-link--portfolio .icon { color: #22c55e; }
+.site-nav .page-link--lists.is-current.page-link--posts .icon { color: #fb923c; }
+.site-nav .page-link--lists.is-current.page-link--books .icon { color: #fbbf24; }
+.site-nav .page-link--lists.is-current.page-link--manga .icon { color: #22d3ee; }
+.site-nav .page-link--lists.is-current.page-link--music .icon { color: #f472b6; }
+.site-nav .page-link--lists.is-current.page-link--movies .icon { color: #c084fc; }
+.site-nav .page-link--lists.is-current.page-link--games .icon { color: #ef4444; }
+.site-nav .page-link--lists.is-current.page-link--theater .icon { color: #10b981; }
+.site-nav .page-link--lists.is-current.page-link--travels .icon { color: #a16207; }
 
 .site-footer {
   color: var(--text-muted);
@@ -203,13 +216,17 @@ blockquote.verse p + p {
   flex: 0 0 auto;
 }
 
-.page-link,
 .post-title,
 .entry-title,
-.post-link {
+.post-link,
+.site-nav .trigger > .page-link {
   .icon {
     color: var(--brand);
   }
+}
+
+.site-nav .nav-lists-menu .page-link:not(.is-current) .icon {
+  color: var(--text-muted);
 }
 
 .page-link {
@@ -297,20 +314,20 @@ blockquote.verse p + p {
 }
 
 @media screen and (min-width: $on-palm + 1) {
-  body:has(.section-rail-layout) .post-header--travels {
+  body:has(.section-rail-layout > .section-rail) .post-header--travels {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 9.5rem;
     column-gap: 1.15rem;
     align-items: baseline;
   }
 
-  body:has(.section-rail-layout) .post-header--travels .post-title,
-  body:has(.section-rail-layout) .post-header--travels .travels-countries-summary {
+  body:has(.section-rail-layout > .section-rail) .post-header--travels .post-title,
+  body:has(.section-rail-layout > .section-rail) .post-header--travels .travels-countries-summary {
     grid-column: 1;
     grid-row: 1;
   }
 
-  body:has(.section-rail-layout) .post-header--travels .travels-countries-summary {
+  body:has(.section-rail-layout > .section-rail) .post-header--travels .travels-countries-summary {
     justify-self: end;
   }
 }
@@ -601,22 +618,150 @@ blockquote.verse p + p {
 .site-header {
   border-top-color: var(--bg);
   border-bottom-color: var(--border-subtle);
+  position: relative;
+  z-index: 1100;
 }
 
-@media screen and (min-width: $on-palm + 1) {
+.nav-lists,
+.nav-lists-mobile {
+  display: none;
+}
+
+.nav-lists > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.nav-lists > summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-lists > summary::after {
+  content: "";
+  width: 0.38em;
+  height: 0.38em;
+  margin-left: 0.35em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-0.12em) rotate(45deg);
+}
+
+.nav-lists[open] > summary::after {
+  transform: translateY(0.08em) rotate(225deg);
+}
+
+.nav-lists-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  z-index: 1;
+  box-sizing: border-box;
+  min-width: 11.5rem;
+  padding: 0.3rem;
+  overflow: hidden;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+.site-nav .nav-lists-menu .page-link {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0.35em 0.55em;
+  line-height: 1.35;
+  border-radius: 7px;
+}
+
+.site-nav .nav-lists-menu .page-link:hover {
+  background: var(--bg-chip);
+}
+
+@mixin nav-desktop {
   .site-nav {
-    .page-link {
-      font-size: 0.95em;
+    position: static;
+    float: right;
+    top: auto;
+    right: auto;
+    height: 54px;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    text-align: left;
+
+    label[for="nav-trigger"],
+    .menu-icon,
+    .nav-trigger {
+      display: none;
     }
 
-    .page-link:not(:last-child) {
-      margin-right: 10px;
+    input ~ .trigger,
+    .trigger {
+      display: flex;
+      align-items: center;
+      height: 54px;
+      clear: none;
+      padding-bottom: 0;
+    }
+
+    .page-link {
+      display: inline-flex;
+      align-items: center;
+      margin-left: 0;
+      padding: 0;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    .trigger > .page-link {
+      margin-right: 20px;
+    }
+
+    .nav-lists {
+      margin-right: 0;
+    }
+
+    .nav-lists > summary.page-link {
+      margin-right: 0;
+    }
+
+    .nav-lists-menu .page-link {
+      display: flex;
+      align-items: center;
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      padding: 0.35em 0.55em;
+      line-height: 1.35;
     }
 
     .icon {
       margin-right: 0.22em;
     }
   }
+
+  .nav-lists {
+    display: flex;
+    align-items: center;
+    position: relative;
+    height: 54px;
+  }
+
+  .nav-lists-mobile {
+    display: none;
+  }
+}
+
+@media screen and (min-width: $on-palm + 1) {
+  @include nav-desktop;
 }
 
 .site-footer {
@@ -670,10 +815,6 @@ html[data-theme="system"] .theme-switch .icon-theme-system {
 }
 
 @media screen and (max-width: $on-palm) {
-  .site-header {
-    z-index: 25;
-  }
-
   .site-nav {
     background-color: var(--bg);
     border-color: var(--border-subtle);
@@ -684,14 +825,21 @@ html[data-theme="system"] .theme-switch .icon-theme-system {
   }
 }
 
-@media screen and (max-width: $on-palm) {
-  .site-header {
-    position: relative;
-    z-index: 40;
-  }
+// Keep the horizontal nav until the window is no wider than the Books list column.
+@media screen and (min-width: calc(#{$content-box-list} + 0.02px)) and (max-width: $on-palm) {
+  @include nav-desktop;
+}
 
+// Hamburger only once the window is as narrow as the Books list column.
+@media screen and (max-width: $content-box-list) {
+  .nav-lists-mobile {
+    display: block;
+  }
+}
+
+@media screen and (max-width: $on-palm) {
   .site-nav .trigger {
-    z-index: 41;
+    z-index: 1;
   }
 
   .travels-map-wrap {
@@ -829,11 +977,12 @@ table {
 @media screen and (min-width: $on-palm + 1) {
   .wrapper {
     margin-left: 5em;
-    max-width: calc(890px - 30px * 2);
+    max-width: $content-box;
   }
 
+  // Nav stays aligned with the Books search column on every page.
   .site-header .wrapper {
-    max-width: 1100px;
+    max-width: $content-box-list;
   }
 
   .post-list {
@@ -845,18 +994,18 @@ table {
   }
 
   body.stats-page .page-content .wrapper {
-    max-width: calc(890px - 30px * 2 + 9.5rem + 1.15rem);
+    max-width: $content-box-rail;
   }
 
   // With a year rail, widen the wrapper to fit the sticky column.
   body:has(.section-rail-layout > .section-rail) .page-content .wrapper {
-    max-width: calc(890px - 30px * 2 + 9.5rem + 1.15rem);
+    max-width: $content-box-rail;
   }
 
   // Music/travels/books/manga/games/movies/theater have no year rail; keep the card column width.
   body:has(.section-rail-layout[data-month-page-size]) .page-content .wrapper,
   body:has(.section-rail-layout[data-year-page-size]) .page-content .wrapper {
-    max-width: calc(890px - 30px * 2 - 2rem);
+    max-width: $content-box-list;
   }
 }
 

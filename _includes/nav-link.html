@@ -1,0 +1,31 @@
+{%- assign my_page = site.pages | where: "path", include.path | first -%}
+{%- unless my_page -%}
+  {%- assign header_slug = include.path | split: "/" | last | split: "." | first -%}
+  {%- assign header_url = "/" | append: header_slug | append: "/" -%}
+  {%- assign header_url_index = header_url | append: "index.html" -%}
+  {%- assign my_page = site.pages | where: "url", header_url | first -%}
+  {%- unless my_page -%}
+    {%- assign my_page = site.pages | where: "url", header_url_index | first -%}
+  {%- endunless -%}
+{%- endunless -%}
+{%- assign nav_link_rendered = false -%}
+{%- assign nav_link_current = false -%}
+{%- assign nav_link_icon = "" -%}
+{%- if my_page.title -%}
+  {%- assign nav_link_rendered = true -%}
+  {%- assign nav_link_icon = my_page.icon -%}
+  {%- assign link_url = my_page.url | replace: 'index.html', '' -%}
+  {%- assign raw_current = include.current_url | default: page.url -%}
+  {%- assign current_url = raw_current | replace: 'index.html', '' -%}
+  {%- if link_url == current_url -%}
+    {%- assign nav_link_current = true -%}
+  {%- elsif my_page.icon == "posts" -%}
+    {%- assign current_prefix = current_url | slice: 0, link_url.size -%}
+    {%- if current_prefix == link_url -%}
+      {%- assign nav_link_current = true -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- unless include.render == false -%}
+  <a class="page-link page-link--{{ my_page.icon }}{% if nav_link_current %} is-current{% endif %}"{% if nav_link_current %} aria-current="page"{% endif %} href="{{ link_url | relative_url }}">{%- include_cached icon.html name=my_page.icon -%}<span class="page-link-label">{{ my_page.title | escape }}</span></a>
+  {%- endunless -%}
+{%- endif -%}
