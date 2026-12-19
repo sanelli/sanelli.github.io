@@ -225,7 +225,8 @@ blockquote.verse p + p {
   }
 }
 
-.site-nav .nav-lists-menu .page-link:not(.is-current) .icon {
+.site-nav .nav-lists-menu .page-link:not(.is-current) .icon,
+.site-nav .nav-lists-mobile .page-link:not(.is-current) .icon {
   color: var(--brand);
 }
 
