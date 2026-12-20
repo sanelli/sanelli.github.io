@@ -4,6 +4,21 @@ years:
       - title: Fantaghirò 4
         url: "https://it.wikipedia.org/wiki/Fantaghirò_4"
         subtitles:
+          - Parte 2
+        date: 2026-12-20
+        rating: 4
+        creators:
+          - name: Lamberto Bava
+            url: "https://it.wikipedia.org/wiki/Lamberto_Bava"
+        language: Italian
+        year: 1994
+        genres:
+          - adventure
+          - fantasy
+          - romance
+      - title: Fantaghirò 4
+        url: "https://it.wikipedia.org/wiki/Fantaghirò_4"
+        subtitles:
           - Parte 1
         date: 2026-12-19
         rating: 4
