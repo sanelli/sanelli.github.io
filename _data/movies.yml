@@ -1,6 +1,18 @@
 years:
   - label: 2026
     entries:
+      - title: Labyrinth
+        url: "https://en.wikipedia.org/wiki/Labyrinth_(1986_film)"
+        date: 2026-12-21
+        rating: 3
+        creators:
+          - name: Jim Henson
+            url: "https://en.wikipedia.org/wiki/Jim_Henson"
+        language: English
+        year: 1986
+        genres:
+          - fantasy
+          - musical
       - title: Fantaghirò 4
         url: "https://it.wikipedia.org/wiki/Fantaghirò_4"
         subtitles:
