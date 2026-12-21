@@ -1,6 +1,19 @@
 years:
   - label: 2026
     entries:
+      - title: Love Goes
+        url: "https://en.wikipedia.org/wiki/Love_Goes"
+        cover: /assets/images/covers/love-goes.jpg
+        date: 2026-12-21
+        rating: 2
+        artists:
+          - name: Sam Smith
+            url: "https://en.wikipedia.org/wiki/Sam_Smith"
+        year: 2020
+        genres:
+          - pop
+          - dance-pop
+          - "R&B"
       - title: Title
         url: "https://en.wikipedia.org/wiki/Title_(EP)"
         cover: /assets/images/covers/title-ep.jpg
