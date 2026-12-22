@@ -18,7 +18,7 @@
 
     <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/nav-lists.js' | relative_url }}"></script>
-    {%- if page.sortable_tables or page.section_rail -%}
+    {%- if page.sortable_tables or page.section_rail or page.logs_table -%}
     <script src="{{ '/assets/js/back-to-top.js' | relative_url }}"></script>
     {%- endif -%}
     {%- if page.sortable_tables -%}
@@ -38,6 +38,9 @@
     {%- if page.stats_chart -%}
     <script src="{{ '/assets/js/stats-chart.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/stats-release-chart.js' | relative_url }}"></script>
+    {%- endif -%}
+    {%- if page.logs_table -%}
+    <script src="{{ '/assets/js/logs-table.js' | relative_url }}"></script>
     {%- endif -%}
     {%- if page.lightbox -%}
     <script src="{{ '/assets/js/lightbox.js' | relative_url }}"></script>

@@ -26,6 +26,11 @@
             {%- assign lists_icon = nav_link_icon -%}
           {%- endif -%}
         {%- endfor -%}
+        {%- include nav-logs-link.html current_url=include.current_url render=false -%}
+        {%- if nav_logs_current -%}
+          {%- assign lists_current = true -%}
+          {%- assign lists_icon = "stats" -%}
+        {%- endif -%}
 
         {%- for path in page_paths -%}
           {%- include nav-link.html path=path current_url=include.current_url render=false -%}
@@ -52,6 +57,8 @@
                 {%- include nav-link.html path=path current_url=include.current_url -%}
               {%- endif -%}
             {%- endfor -%}
+            <div class="nav-lists-separator" role="separator"></div>
+            {%- include nav-logs-link.html current_url=include.current_url -%}
           </div>
         </details>
 
@@ -62,6 +69,8 @@
               {%- include nav-link.html path=path current_url=include.current_url -%}
             {%- endif -%}
           {%- endfor -%}
+          <div class="nav-lists-separator" role="separator"></div>
+          {%- include nav-logs-link.html current_url=include.current_url -%}
         </div>
       </div>
     </nav>

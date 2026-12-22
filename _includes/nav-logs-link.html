@@ -1,0 +1,14 @@
+{%- assign logs_page = site.pages | where: "path", "log-book.markdown" | first -%}
+{%- assign nav_logs_current = false -%}
+{%- if logs_page and logs_page.title -%}
+  {%- assign logs_url = logs_page.url | replace: "index.html", "" -%}
+  {%- assign raw_current = include.current_url | default: page.url -%}
+  {%- assign current_url = raw_current | replace: "index.html", "" -%}
+  {%- assign current_prefix = current_url | slice: 0, logs_url.size -%}
+  {%- if current_url == logs_url or current_prefix == logs_url -%}
+    {%- assign nav_logs_current = true -%}
+  {%- endif -%}
+  {%- unless include.render == false -%}
+  <a class="page-link page-link--stats{% if nav_logs_current %} is-current{% endif %}"{% if nav_logs_current %} aria-current="page"{% endif %} href="{{ logs_url | relative_url }}">{%- include_cached icon.html name=logs_page.icon -%}<span class="page-link-label">{{ logs_page.title | escape }}</span></a>
+  {%- endunless -%}
+{%- endif -%}

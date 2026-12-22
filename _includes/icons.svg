@@ -308,6 +308,9 @@
     <path d="M6 11h4M8 9v4"/>
     <path d="M15 12h.01M18 10h.01"/>
   </symbol>
+  <symbol id="icon-filter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 5h16l-6.2 7.2V19l-3.6 1.6v-8.4z"/>
+  </symbol>
   <symbol id="icon-star" viewBox="0 0 24 24">
     <path fill="currentColor" d="M12 2.6 14.86 8.4l6.39.93-4.62 4.5 1.09 6.37L12 17.37 6.28 20.2l1.09-6.37-4.62-4.5 6.39-.93L12 2.6z"/>
   </symbol>

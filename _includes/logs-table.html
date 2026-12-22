@@ -1,0 +1,185 @@
+{%- assign current_year = site.time | date: "%Y" | plus: 0 -%}
+{%- assign log_year = page.log_year | default: current_year | plus: 0 -%}
+{%- assign oldest_year = current_year | minus: 9 -%}
+
+<h2 class="logs-year">{{ log_year }}</h2>
+
+<div class="logs-table-wrap">
+<table class="logs-table" data-logs-table>
+  <thead>
+    <tr>
+      <th class="logs-col-icon" data-sort-key="icon" aria-sort="none">
+        <div class="logs-th">
+          <button type="button" class="logs-sort">Icon{% include sort-icon.html %}</button>
+          <div class="logs-filter" data-logs-filter="icon" data-logs-icon-filter>
+            <button type="button" class="logs-filter-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Filter by icon">{%- include icon.html name="filter" -%}</button>
+            <div class="logs-filter-menu logs-icon-menu" hidden role="listbox" aria-multiselectable="true"></div>
+          </div>
+        </div>
+      </th>
+      <th class="logs-col-date" data-sort-key="date" aria-sort="descending">
+        <div class="logs-th">
+          <button type="button" class="logs-sort">Date{% include sort-icon.html %}</button>
+          <div class="logs-filter" data-logs-filter="date">
+            <button type="button" class="logs-filter-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Filter by date">{%- include icon.html name="filter" -%}</button>
+            <div class="logs-filter-menu" hidden>
+              <label>From <input type="date" class="logs-date-from" autocomplete="off"></label>
+              <label>To <input type="date" class="logs-date-to" autocomplete="off"></label>
+            </div>
+          </div>
+        </div>
+      </th>
+      <th class="logs-col-title" data-sort-key="title" aria-sort="none">
+        <div class="logs-th">
+          <button type="button" class="logs-sort">Title{% include sort-icon.html %}</button>
+          <div class="logs-filter" data-logs-filter="title">
+            <button type="button" class="logs-filter-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Filter by title">{%- include icon.html name="filter" -%}</button>
+            <div class="logs-filter-menu" hidden>
+              <input type="search" class="logs-filter-title" placeholder="Filter title" autocomplete="off" aria-label="Filter title">
+            </div>
+          </div>
+        </div>
+      </th>
+      <th class="logs-col-by" data-sort-key="by" aria-sort="none">
+        <div class="logs-th">
+          <button type="button" class="logs-sort">By{% include sort-icon.html %}</button>
+          <div class="logs-filter" data-logs-filter="by">
+            <button type="button" class="logs-filter-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Filter by author or credit">{%- include icon.html name="filter" -%}</button>
+            <div class="logs-filter-menu" hidden>
+              <input type="search" class="logs-filter-by" placeholder="Filter by" autocomplete="off" aria-label="Filter by">
+            </div>
+          </div>
+        </div>
+      </th>
+      <th class="logs-col-stars" data-sort-key="stars" aria-sort="none">
+        <div class="logs-th">
+          <button type="button" class="logs-sort">Stars{% include sort-icon.html %}</button>
+          <div class="logs-filter" data-logs-filter="stars" data-logs-rating-filter>
+            <button type="button" class="logs-filter-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Filter by stars">{%- include icon.html name="filter" -%}</button>
+            <div class="logs-filter-menu" hidden role="listbox" aria-multiselectable="true">
+              {%- assign star_values = "5,4,3,2,1" | split: "," -%}
+              {%- for stars in star_values -%}
+              <label class="media-rating-combo-option" role="option">
+                <input type="checkbox" value="{{ stars }}" aria-label="{{ stars }} stars">
+                <span>{%- include media-stars.html rating=stars -%}</span>
+              </label>
+              {%- endfor -%}
+            </div>
+          </div>
+        </div>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    {%- for group in site.data.books.years -%}
+      {%- assign group_year = group.label | plus: 0 -%}
+      {%- if group_year == log_year -%}
+        {%- for item in group.entries -%}
+          {%- include logs-row.html kind="books" item=item icon="books" year=log_year -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for group in site.data.manga.years -%}
+      {%- assign group_year = group.label | plus: 0 -%}
+      {%- if group_year == log_year -%}
+        {%- for item in group.entries -%}
+          {%- include logs-row.html kind="manga" item=item icon="manga" year=log_year -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for group in site.data.music.years -%}
+      {%- assign group_year = group.label | plus: 0 -%}
+      {%- if group_year == log_year -%}
+        {%- for item in group.entries -%}
+          {%- include logs-row.html kind="music" item=item icon="music" year=log_year -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for group in site.data.movies.years -%}
+      {%- assign group_year = group.label | plus: 0 -%}
+      {%- if group_year == log_year -%}
+        {%- for item in group.entries -%}
+          {%- include logs-row.html kind="movies" item=item icon="movies" year=log_year -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for group in site.data.games.years -%}
+      {%- assign group_year = group.label | plus: 0 -%}
+      {%- if group_year == log_year -%}
+        {%- for item in group.entries -%}
+          {%- include logs-row.html kind="games" item=item icon="games" year=log_year -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for group in site.data.theater.years -%}
+      {%- assign group_year = group.label | plus: 0 -%}
+      {%- if group_year == log_year -%}
+        {%- for item in group.entries -%}
+          {%- include logs-row.html kind="theater" item=item icon="theater" year=log_year -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for group in site.data.travels.years -%}
+      {%- assign group_year = group.label | plus: 0 -%}
+      {%- if group_year == log_year -%}
+        {%- for item in group.entries -%}
+          {%- include logs-row.html kind="travels" item=item icon="travels" year=log_year -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for post in site.posts -%}
+      {%- assign post_year = post.date | date: "%Y" | plus: 0 -%}
+      {%- if post_year == log_year -%}
+        {%- assign post_icon = post.icon | default: "posts" -%}
+        {%- assign post_project = nil -%}
+        {%- for candidate in site.data.projects -%}
+          {%- if post.categories contains candidate.category -%}
+            {%- assign post_project = candidate -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+        {%- if post_project -%}
+          {%- assign post_icon = "portfolio" -%}
+        {%- endif -%}
+        {%- include logs-row.html kind="post" item=post icon=post_icon year=log_year date=post.date title=post.title url=post.url -%}
+      {%- endif -%}
+    {%- endfor -%}
+  </tbody>
+</table>
+</div>
+<p class="media-filter-status logs-filter-status" hidden></p>
+
+{%- assign newer_year = log_year | plus: 1 -%}
+{%- assign older_year = log_year | minus: 1 -%}
+<nav class="pagination logs-pagination" aria-label="Log years">
+  {%- if log_year < current_year -%}
+    {%- if newer_year == current_year -%}
+    <a class="pagination-link" href="{{ '/log-book/' | relative_url }}">Newer</a>
+    {%- else -%}
+    <a class="pagination-link" href="{{ '/log-book/' | append: newer_year | append: '/' | relative_url }}">Newer</a>
+    {%- endif -%}
+  {%- else -%}
+  <span class="pagination-link pagination-link--disabled">Newer</span>
+  {%- endif -%}
+
+  <span class="pagination-pages">
+    {%- for i in (0..9) -%}
+      {%- assign year = current_year | minus: i -%}
+      {%- if year == log_year -%}
+      <span class="pagination-num pagination-num--current" aria-current="page">{{ year }}</span>
+      {%- elsif year == current_year -%}
+      <a class="pagination-num" href="{{ '/log-book/' | relative_url }}">{{ year }}</a>
+      {%- else -%}
+      <a class="pagination-num" href="{{ '/log-book/' | append: year | append: '/' | relative_url }}">{{ year }}</a>
+      {%- endif -%}
+    {%- endfor -%}
+  </span>
+
+  {%- if log_year > oldest_year -%}
+  <a class="pagination-link" href="{{ '/log-book/' | append: older_year | append: '/' | relative_url }}">Older</a>
+  {%- else -%}
+  <span class="pagination-link pagination-link--disabled">Older</span>
+  {%- endif -%}
+</nav>
+
+{% include back-to-top.html %}

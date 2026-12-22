@@ -1,0 +1,58 @@
+{%- assign kind = include.kind -%}
+{%- assign item = include.item -%}
+{%- assign row_icon = include.icon -%}
+{%- assign row_date = include.date | default: item.date -%}
+{%- assign row_title = include.title | default: item.title -%}
+{%- assign row_url = include.url | default: item.url -%}
+{%- assign row_rating = include.rating | default: item.rating -%}
+{%- if row_date -%}
+{%- assign date_year = row_date | date: "%Y" | plus: 0 -%}
+{%- if date_year == include.year -%}
+{%- capture people_html -%}
+  {%- if kind == "books" or kind == "manga" -%}
+    {%- include media-people.html people=item.authors join=", " -%}
+  {%- elsif kind == "music" -%}
+    {%- include media-people.html people=item.artists join=", " -%}
+  {%- elsif kind == "movies" -%}
+    {%- include media-people.html people=item.creators join=", " -%}
+  {%- elsif kind == "games" -%}
+    {%- include media-people.html people=item.developers join=", " -%}
+  {%- elsif kind == "travels" -%}
+    {%- include media-places.html places=item.places join=", " names_only=true -%}
+  {%- elsif kind == "theater" -%}
+    {{ item.venue | escape }}
+  {%- endif -%}
+{%- endcapture -%}
+{%- capture people_text -%}
+  {%- if kind == "books" or kind == "manga" -%}
+    {%- for person in item.authors -%}{{ person.name }} {% endfor -%}
+  {%- elsif kind == "music" -%}
+    {%- for person in item.artists -%}{{ person.name }} {% endfor -%}
+  {%- elsif kind == "movies" -%}
+    {%- for person in item.creators -%}{{ person.name }} {% endfor -%}
+  {%- elsif kind == "games" -%}
+    {%- for person in item.developers -%}{{ person.name }} {% endfor -%}
+  {%- elsif kind == "travels" -%}
+    {%- for place in item.places -%}{{ place.name }} {{ place.country }} {% endfor -%}
+  {%- elsif kind == "theater" -%}
+    {{ item.venue }}
+  {%- endif -%}
+{%- endcapture -%}
+{%- capture title_text -%}{{ row_title }}{% if item.subtitles %} {% for subtitle in item.subtitles %}{{ subtitle }} {% endfor %}{% endif %}{%- endcapture -%}
+{%- assign search_blob = row_date | append: " " | append: title_text | append: " " | append: people_text | append: " " | append: row_icon -%}
+<tr class="logs-row" data-icon="{{ row_icon | escape }}" data-date="{{ row_date | date: '%Y-%m-%d' }}" data-rating="{% if row_rating != nil %}{{ row_rating }}{% endif %}" data-search="{{ search_blob | downcase | strip | xml_escape }}">
+  <td class="logs-col-icon" data-sort="{{ row_icon | escape }}">{%- include icon.html name=row_icon -%}</td>
+  <td class="logs-col-date" data-sort="{{ row_date | date: '%Y-%m-%d' }}"><nobr>{{ row_date | date: "%Y-%m-%d" }}</nobr></td>
+  <td class="logs-col-title" data-sort="{{ row_title | escape }}">
+    {%- include media-link.html text=row_title url=row_url -%}
+    {%- if item.subtitles -%}
+    <br/><span class="media-subtitle">{%- for subtitle in item.subtitles -%}<strong>{{ subtitle | escape }}</strong>{%- unless forloop.last -%}<br/>{%- endunless -%}{%- endfor -%}</span>
+    {%- endif -%}
+  </td>
+  <td class="logs-col-by" data-sort="{{ people_text | strip | escape }}">{{ people_html }}</td>
+  <td class="logs-col-stars" data-sort="{% if row_rating != nil %}{{ row_rating }}{% else %}0{% endif %}">
+    {%- if row_rating != nil and row_rating > 0 -%}{%- include media-stars.html rating=row_rating -%}{%- endif -%}
+  </td>
+</tr>
+{%- endif -%}
+{%- endif -%}
