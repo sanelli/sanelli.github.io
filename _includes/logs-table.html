@@ -130,18 +130,7 @@
     {%- for post in site.posts -%}
       {%- assign post_year = post.date | date: "%Y" | plus: 0 -%}
       {%- if post_year == log_year -%}
-        {%- assign post_icon = post.icon | default: "posts" -%}
-        {%- assign post_project = nil -%}
-        {%- for candidate in site.data.projects -%}
-          {%- if post.categories contains candidate.category -%}
-            {%- assign post_project = candidate -%}
-            {%- break -%}
-          {%- endif -%}
-        {%- endfor -%}
-        {%- if post_project -%}
-          {%- assign post_icon = "portfolio" -%}
-        {%- endif -%}
-        {%- include logs-row.html kind="post" item=post icon=post_icon year=log_year date=post.date title=post.title url=post.url -%}
+        {%- include logs-row.html kind="post" item=post icon="posts" year=log_year date=post.date title=post.title url=post.url -%}
       {%- endif -%}
     {%- endfor -%}
   </tbody>
