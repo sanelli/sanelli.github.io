@@ -676,6 +676,18 @@ years:
           - novel
   - label: 2020
     entries:
+      - title: Il mio lungo viaggio
+        cover: /assets/images/covers/il-mio-lungo-viaggio.jpg
+        date: 2020-05-03
+        rating: 4
+        authors:
+          - name: Piero Angela
+            url: "https://en.wikipedia.org/wiki/Piero_Angela"
+        language: Italian
+        year: 2017
+        genres:
+          - autobiography
+          - memoir
       - title: I promessi sposi
         url: "https://it.wikipedia.org/wiki/I_promessi_sposi"
         date: 2020-04-17
@@ -688,6 +700,92 @@ years:
         genres:
           - historical
           - novel
+  - label: 2019
+    entries:
+      - title: Il guardiano dei sogni
+        cover: /assets/images/covers/il-guardiano-dei-sogni.jpg
+        date: 2019-09-04
+        rating: 2
+        authors:
+          - name: Paolo Maurensig
+            url: "https://en.wikipedia.org/wiki/Paolo_Maurensig"
+        language: Italian
+        year: 2003
+        genres:
+          - novel
+      - title: Lolita
+        url: "https://en.wikipedia.org/wiki/Lolita"
+        date: 2019-08-09
+        rating: 5
+        authors:
+          - name: Vladimir Nabokov
+            url: "https://en.wikipedia.org/wiki/Vladimir_Nabokov"
+        language: Italian
+        year: 1955
+        genres:
+          - novel
+      - title: A Mathematician's Apology
+        url: "https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology"
+        cover: /assets/images/covers/a-mathematicians-apology.jpg
+        date: 2019-02-10
+        rating: 2
+        authors:
+          - name: G. H. Hardy
+            url: "https://en.wikipedia.org/wiki/G._H._Hardy"
+        language: English
+        year: 1940
+        genres:
+          - essay
+  - label: 2018
+    entries:
+      - title: The God Delusion
+        url: "https://en.wikipedia.org/wiki/The_God_Delusion"
+        cover: /assets/images/covers/the-god-delusion.jpg
+        date: 2018-10-11
+        rating: 4
+        authors:
+          - name: Richard Dawkins
+            url: "https://en.wikipedia.org/wiki/Richard_Dawkins"
+        language: English
+        year: 2006
+        genres:
+          - non-fiction
+      - title: Philomena
+        cover: /assets/images/covers/philomena.jpg
+        subtitles:
+          - The Lost Child of Philomena Lee
+        date: 2018-06-20
+        rating: 3
+        authors:
+          - name: Martin Sixsmith
+            url: "https://en.wikipedia.org/wiki/Martin_Sixsmith"
+        language: Italian
+        year: 2009
+        genres:
+          - non-fiction
+      - title: Seminario sulla gioventù
+        cover: /assets/images/covers/seminario-sulla-gioventu.jpg
+        url: "https://it.wikipedia.org/wiki/Seminario_sulla_gioventù"
+        date: 2018-05-04
+        rating: 3
+        authors:
+          - name: Aldo Busi
+            url: "https://en.wikipedia.org/wiki/Aldo_Busi"
+        language: Italian
+        year: 1984
+        genres:
+          - novel
+      - title: La congiura dei somari
+        cover: /assets/images/covers/la-congiura-dei-somari.jpg
+        date: 2018-02-11
+        rating: 3
+        authors:
+          - name: Roberto Burioni
+            url: "https://en.wikipedia.org/wiki/Roberto_Burioni"
+        language: Italian
+        year: 2017
+        genres:
+          - non-fiction
 past:
   - title: "1984"
     cover: "https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg"
@@ -834,16 +932,6 @@ past:
     year: 1925
     genres:
       - novel
-  - title: Il guardiano dei sogni
-    cover: /assets/images/covers/il-guardiano-dei-sogni.jpg
-    rating: 2
-    authors:
-      - name: Paolo Maurensig
-        url: "https://en.wikipedia.org/wiki/Paolo_Maurensig"
-    language: Italian
-    year: 2003
-    genres:
-      - novel
   - title: Il ladro di anime
     cover: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Seelenbrecher_Foto_Promo.jpg"
     url: "https://de.wikipedia.org/wiki/Der_Seelenbrecher"
@@ -883,17 +971,6 @@ past:
     year: 2020
     genres:
       - graphic novel
-  - title: Il mio lungo viaggio
-    cover: /assets/images/covers/il-mio-lungo-viaggio.jpg
-    rating: 3
-    authors:
-      - name: Piero Angela
-        url: "https://en.wikipedia.org/wiki/Piero_Angela"
-    language: Italian
-    year: 2017
-    genres:
-      - autobiography
-      - memoir
   - title: Il miracolo di padre Malachia
     cover: "https://upload.wikimedia.org/wikipedia/en/8/89/Father_malachy.jpg"
     url: "https://it.wikipedia.org/wiki/Il_miracolo_di_padre_Malachia"
@@ -1000,16 +1077,6 @@ past:
     year: 1975
     genres:
       - horror
-  - title: Lolita
-    url: "https://en.wikipedia.org/wiki/Lolita"
-    rating: 5
-    authors:
-      - name: Vladimir Nabokov
-        url: "https://en.wikipedia.org/wiki/Vladimir_Nabokov"
-    language: Italian
-    year: 1955
-    genres:
-      - novel
   - title: Misery
     cover: "https://upload.wikimedia.org/wikipedia/commons/1/14/Misery_%281987%29_front_cover%2C_first_edition.jpg"
     url: "https://it.wikipedia.org/wiki/Misery"
@@ -1032,17 +1099,6 @@ past:
     year: 1947
     genres:
       - memoir
-  - title: Seminario sulla gioventù
-    cover: /assets/images/covers/seminario-sulla-gioventu.jpg
-    url: "https://it.wikipedia.org/wiki/Seminario_sulla_gioventù"
-    rating: 3
-    authors:
-      - name: Aldo Busi
-        url: "https://en.wikipedia.org/wiki/Aldo_Busi"
-    language: Italian
-    year: 1984
-    genres:
-      - novel
   - title: Shining
     cover: "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Shining_%281977%29_front_cover%2C_first_edition.jpg"
     url: "https://it.wikipedia.org/wiki/Shining"
