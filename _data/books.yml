@@ -674,6 +674,20 @@ years:
         year: 1898
         genres:
           - novel
+  - label: 2020
+    entries:
+      - title: I promessi sposi
+        url: "https://it.wikipedia.org/wiki/I_promessi_sposi"
+        date: 2020-04-17
+        rating: 4
+        authors:
+          - name: Alessandro Manzoni
+            url: "https://en.wikipedia.org/wiki/Alessandro_Manzoni"
+        language: Italian
+        year: 1827
+        genres:
+          - historical
+          - novel
 past:
   - title: "1984"
     cover: "https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg"
@@ -782,17 +796,6 @@ past:
     language: Italian
     year: 2012
     genres:
-      - novel
-  - title: I promessi sposi
-    url: "https://it.wikipedia.org/wiki/I_promessi_sposi"
-    rating: 4
-    authors:
-      - name: Alessandro Manzoni
-        url: "https://en.wikipedia.org/wiki/Alessandro_Manzoni"
-    language: Italian
-    year: 1827
-    genres:
-      - historical
       - novel
   - title: Il gioco di Gerald
     cover: "https://upload.wikimedia.org/wikipedia/en/b/b4/GeraldsGame.jpg"
