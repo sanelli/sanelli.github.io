@@ -1,6 +1,17 @@
 years:
   - label: 2026
     entries:
+      - title: Tu
+        url: "https://it.wikipedia.org/wiki/Tu_(album)"
+        cover: /assets/images/covers/tu-tozzi.jpg
+        date: 2026-12-23
+        rating: 2
+        artists:
+          - name: Umberto Tozzi
+            url: "https://en.wikipedia.org/wiki/Umberto_Tozzi"
+        year: 1978
+        genres:
+          - pop
       - title: Love Goes
         url: "https://en.wikipedia.org/wiki/Love_Goes"
         cover: /assets/images/covers/love-goes.jpg
