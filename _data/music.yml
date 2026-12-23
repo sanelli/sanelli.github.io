@@ -1,6 +1,21 @@
 years:
   - label: 2026
     entries:
+      - title: E tu...
+        url: "https://it.wikipedia.org/wiki/E_tu..."
+        cover: /assets/images/covers/e-tu-baglioni.jpg
+        date: 2026-12-23
+        rating: 3
+        artists:
+          - name: Claudio Baglioni
+            url: "https://en.wikipedia.org/wiki/Claudio_Baglioni"
+        year: 1974
+        genres:
+          - pop
+          - pop rock
+          - indie rock
+          - progressive rock
+          - folk rock
       - title: Tu
         url: "https://it.wikipedia.org/wiki/Tu_(album)"
         cover: /assets/images/covers/tu-tozzi.jpg
