@@ -1,6 +1,18 @@
 years:
   - label: 2026
     entries:
+      - title: Balto
+        url: "https://en.wikipedia.org/wiki/Balto_(film)"
+        date: 2026-12-24
+        rating: 4
+        creators:
+          - name: Simon Wells
+            url: "https://en.wikipedia.org/wiki/Simon_Wells"
+        language: Italian
+        year: 1995
+        genres:
+          - animated
+          - adventure
       - title: Labyrinth
         url: "https://en.wikipedia.org/wiki/Labyrinth_(1986_film)"
         date: 2026-12-21
