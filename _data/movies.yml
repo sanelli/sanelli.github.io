@@ -1,6 +1,20 @@
 years:
   - label: 2026
     entries:
+      - title: Klaus - I segreti del Natale
+        url: "https://it.wikipedia.org/wiki/Klaus_-_I_segreti_del_Natale"
+        cover: /assets/images/covers/klaus-i-segreti-del-natale.jpg
+        date: 2026-12-24
+        rating: 5
+        creators:
+          - name: Sergio Pablos
+            url: "https://en.wikipedia.org/wiki/Sergio_Pablos"
+        language: Italian
+        year: 2019
+        genres:
+          - animated
+          - adventure
+          - comedy
       - title: Balto
         url: "https://en.wikipedia.org/wiki/Balto_(film)"
         date: 2026-12-24
