@@ -1,6 +1,29 @@
 years:
   - label: 2026
     entries:
+      - title: 1000 Forms of Fear
+        url: "https://en.wikipedia.org/wiki/1000_Forms_of_Fear"
+        date: 2026-12-27
+        rating: 3
+        artists:
+          - name: Sia
+            url: "https://en.wikipedia.org/wiki/Sia_(musician)"
+        year: 2014
+        genres:
+          - electropop
+      - title: First Band on the Moon
+        url: "https://en.wikipedia.org/wiki/First_Band_on_the_Moon"
+        date: 2026-12-27
+        rating: 2
+        artists:
+          - name: The Cardigans
+            url: "https://en.wikipedia.org/wiki/The_Cardigans"
+        year: 1996
+        genres:
+          - pop rock
+          - power pop
+          - indie pop
+          - electropop
       - title: E tu...
         url: "https://it.wikipedia.org/wiki/E_tu..."
         cover: /assets/images/covers/e-tu-baglioni.jpg
