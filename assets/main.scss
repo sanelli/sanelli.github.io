@@ -3188,6 +3188,12 @@ table.logs-table .logs-filter-menu {
   white-space: nowrap;
 }
 
+table.logs-table .logs-col-icon .logs-filter-menu,
+table.logs-table .logs-col-date .logs-filter-menu {
+  left: 0;
+  right: auto;
+}
+
 table.logs-table .logs-filter-menu label {
   display: flex;
   align-items: center;
